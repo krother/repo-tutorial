@@ -8,7 +8,7 @@ authors = [
 description = "Masterclass on the Repository Pattern"
 readme = "README.md"
 classifiers = ["License :: OSI Approved :: Creative Commons CC-BY-SA 4.0"]
-requires-python = ">=3.12"
+requires-python = "==3.13.18"
 dependencies = [
     "furo>=2024.8.6",
     "myst-parser>=4.0.1",

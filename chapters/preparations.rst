@@ -48,7 +48,7 @@ We will use ``uv`` to manage the environment. The following should create the en
 
 .. code::
 
-    python -m pip install uv
+    curl -LsSf https://astral.sh/uv/install.sh | sh
     uv sync
 
 Then, run the tests:
